@@ -1,6 +1,6 @@
 # Stan Posokhov
 
-> Front-end developer from Ukraine, building websites since 2016. Main stack: Vue 3, Nuxt 3, WordPress. Uses AI tools as an assistant in day-to-day development.
+> Product engineer (web & AI) from Ukraine, building websites since 2016. Builds web products end to end with AI agents (Claude Code, Cursor, MCP). Main stack: Vue 3, Nuxt 3, WordPress.
 
 The site is a single page per language with sections: About, Skills, Certificates, Portfolio, Contacts. Sections open via URL hash, e.g. https://posokhov.com/en#portfolio.
 
