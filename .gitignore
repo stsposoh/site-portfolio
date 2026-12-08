@@ -9,3 +9,4 @@ AGENTS.md
 backend/.cursor
 
 .playwright-mcp
+.wrangler
